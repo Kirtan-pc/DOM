@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Portfolio</title>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Header -->
+    <header>
+        <h1>Kirtan Devadiga</h1>
+        <p class="designation">Web Developer & Designer</p>
+    </header>
+
+    <!-- Profile Section -->
+    <section class="profile">
+        <img src="photo.jpg" alt="Profile Picture">
+        <div class="description">
+            <h2>About Me</h2>
+            <p>I am a passionate web developer with expertise in HTML, CSS, and JavaScript. I create responsive and user-friendly web applications.</p>
+        </div>
+    </section>
+
+    <!-- DOM Manipulation Section -->
+    <section class="dom-section">
+        <h2>Interactive DOM Manipulation Demo</h2>
+
+        <!-- Task 1: Change Paragraph Text -->
+        <div class="task">
+            <h3>Task 1: Change Paragraph Text</h3>
+            <p id="dynamicParagraph">This is the original text. Click the button to change me!</p>
+            <button id="changeTextBtn">Change Text</button>
+        </div>
+
+        <!-- Task 2 & 3: Dynamic List with Add/Remove -->
+        <div class="task">
+            <h3>Task 2 & 3: Dynamic List Management</h3>
+            <div class="list-container">
+                <input type="text" id="itemInput" placeholder="Enter item name">
+                <button id="addItemBtn">Add Item to List</button>
+                <button id="removeItemBtn">Remove Last Item</button>
+            </div>
+            <ul id="dynamicList">
+                <li>Initial Item 1</li>
+                <li>Initial Item 2</li>
+            </ul>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section class="skills">
+        <h2>Skills</h2>
+        <ul>
+            <li>HTML5</li>
+            <li>CSS3</li>
+            <li>JavaScript</li>
+            <li>Responsive Design</li>
+        </ul>
+    </section>
+
+    <!-- Projects Section -->
+    <section class="projects">
+        <h2>Projects</h2>
+        <div class="project-card">
+            <h3>Portfolio Website</h3>
+            <p>A responsive personal portfolio built with HTML, CSS, and JavaScript.</p>
+        </div>
+        <div class="project-card">
+            <h3>To-Do Application</h3>
+            <p>A simple task management app with add, edit, and delete functionality.</p>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <p>&copy; 2026 John Doe. All rights reserved.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
